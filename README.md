@@ -55,6 +55,8 @@ This is a curated starter directory, not an exhaustive global database or a live
 
 - [Awesome AI](https://github.com/hades217/awesome-ai) — the broader AI resource list, including models, coding tools, courses and communities.
 
+- [Awesome Free AI](https://awesome-free-ai.yanstd.dev/) — Daily-verified open-source directory of free AI APIs, coding agents, and free GPU resources with documented quotas and a public JSON API ([GitHub](https://github.com/yanstd888/awesome-free-ai)).
+
 ## Contribute
 
 Suggest a community or correction through an issue or pull request. Include the city, official organiser page and what makes it useful. Maintainer affiliation must be disclosed. No paid placement, referral links or copied city pages.
